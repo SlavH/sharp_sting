@@ -1,0 +1,10 @@
+build/
+*.exe
+*.obj
+*.o
+*.d
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+_skipped/
+*.user
